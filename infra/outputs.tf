@@ -17,3 +17,13 @@ output "nsg_id" {
   description = "ID do Network Security Group"
   value       = azurerm_network_security_group.private.id
 }
+
+output "key_vault_id" {
+  description = "ID do Key Vault criado"
+  value       = azurerm_key_vault.main.id
+}
+
+output "key_vault_uri" {
+  description = "URI do Key Vault"
+  value       = azurerm_key_vault.main.vault_uri
+}

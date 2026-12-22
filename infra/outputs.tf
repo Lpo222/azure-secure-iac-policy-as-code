@@ -18,6 +18,15 @@ output "nsg_id" {
   value       = azurerm_network_security_group.private.id
 }
 
+output "key_vault_id" {
+  description = "ID do Key Vault criado"
+  value       = azurerm_key_vault.main.id
+}
+
+output "key_vault_uri" {
+  description = "URI do Key Vault"
+  value       = azurerm_key_vault.main.vault_uri
+
 output "storage_account_name" {
   description = "Nome da Storage Account criada"
   value       = azurerm_storage_account.main.name

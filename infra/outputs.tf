@@ -26,4 +26,13 @@ output "key_vault_id" {
 output "key_vault_uri" {
   description = "URI do Key Vault"
   value       = azurerm_key_vault.main.vault_uri
+
+output "storage_account_name" {
+  description = "Nome da Storage Account criada"
+  value       = azurerm_storage_account.main.name
+}
+
+output "storage_account_id" {
+  description = "ID da Storage Account"
+  value       = azurerm_storage_account.main.id
 }
